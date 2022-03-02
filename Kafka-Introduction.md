@@ -30,8 +30,8 @@ Producers will send messages to Kafka cluster and Kafka clusters are nothing but
 
 _**Summary :-**_
 
-_* Kafka is a distributed streaming platform._
-_* It can be used as enterprise messaging system._
-_* It can be used for stream processing._
-_* It also provides connectors to import and export bulk data from databases and other systems._
+* _Kafka is a distributed streaming platform.__
+* _It can be used as enterprise messaging system.__
+* _It can be used for stream processing.__
+* _It also provides connectors to import and export bulk data from databases and other systems._
  
