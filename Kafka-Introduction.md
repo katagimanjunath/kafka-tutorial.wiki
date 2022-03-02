@@ -6,6 +6,8 @@ _Kafka was originally developed at LinkedIn and later open sourced in 2011 since
 
 Kafka is a distributed streaming platform. 
 
+Stream is nothing but a continuous flow of data or continuous stream of messages.
+
 It is similar to messaging system. Messaging system contains following components.
 1. Producer :- Producers are client applications they send some messages
 2. Message Broker :- Brokers receive message from Broker and they store these messages.
