@@ -22,7 +22,9 @@ To solve this issue, LinkedIn has developed highly scalable and fault tolerant m
 
 ![Kafka-Official](https://github.com/katagimanjunath/kafka-tutorial/blob/main/kafka-official.PNG)
 
+Producers will send messages to Kafka cluster and Kafka clusters are nothing but bunch brokers running in a group of computers or machines. Kafka clusters take message from producers and they store it. consumers read message from Kafka clusters process it and do whatever they want may be send them to downstream applications or modify the message and send back to Kafka cluster for someone else to read the modified message.
 
+_**Note :-**_
 
 
  
