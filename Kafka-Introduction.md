@@ -5,10 +5,14 @@ _Kafka was originally developed at LinkedIn and later open sourced in 2011 since
 ### **What is Kafka ?**
 
 Kafka is a distributed streaming platform. 
+
 It is similar to messaging system. Messaging system contains following components.
 1. Producer :- Producers are client applications they send some messages
 2. Message Broker :- Brokers receive message from Broker and they store these messages.
 3. Consumer :- Consumers read these messages and perform required operation.
+
+**What is Stream ?**
+Stream is nothing but a continuous flow of data or continuous stream of messages.
 
  ![Sample-Messaging-System](https://github.com/katagimanjunath/kafka-tutorial/blob/main/message-broker.png)
 
@@ -24,7 +28,10 @@ To solve this issue, LinkedIn has developed highly scalable and fault tolerant m
 
 Producers will send messages to Kafka cluster and Kafka clusters are nothing but bunch brokers running in a group of computers or machines. Kafka clusters take message from producers and they store it. consumers read message from Kafka clusters process it and do whatever they want may be send them to downstream applications or modify the message and send back to Kafka cluster for someone else to read the modified message.
 
-_**Note :-**_
+
+
+
+
 
 
  
