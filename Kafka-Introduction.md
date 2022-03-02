@@ -14,5 +14,9 @@ It is similar to messaging system. Messaging system contains following component
 
 This Messaging system looks simple but in the large organization there will be many source systems and multiple destination systems and when source and destination systems keep getting bigger and bigger we can not manage the data pipeline because some part of data pipeline keep breaking everyday.
 
+![Data-Pipeline](https://github.com/katagimanjunath/kafka-tutorial/blob/main/Data-Pipeline.PNG)
+
 To solve this issue, LinkedIn has developed highly scalable and fault tolerant messaging system called Kafka.
+
+
  
