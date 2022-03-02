@@ -4,7 +4,7 @@ _Kafka was originally developed at LinkedIn and later open sourced in 2011 since
 
 ### **What is Kafka ?**
 
-Kafka is a distributed streaming platform. 
+Kafka is a distributed streaming platform used to handle real-time data. 
 
 Stream is nothing but a continuous flow of data or continuous stream of messages.
 
