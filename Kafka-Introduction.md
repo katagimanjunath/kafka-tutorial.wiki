@@ -18,5 +18,11 @@ This Messaging system looks simple but in the large organization there will be m
 
 To solve this issue, LinkedIn has developed highly scalable and fault tolerant messaging system called Kafka.
 
+![Kafka-Digram](https://github.com/katagimanjunath/kafka-tutorial/blob/main/kafka-daigram.PNG) 
+
+![Kafka-Official](https://github.com/katagimanjunath/kafka-tutorial/blob/main/kafka-official.PNG)
+
+
+
 
  
