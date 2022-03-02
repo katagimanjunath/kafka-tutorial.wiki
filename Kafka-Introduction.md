@@ -10,4 +10,4 @@ It is similar to messaging system. Messaging system contains following component
 2. Message Broker
 3. Consumer
 
-![Sample-Messaging-System](https://github.com/katagimanjunath/kafka-tutorial/blob/main/message-broker.png)
+                          ![Sample-Messaging-System](https://github.com/katagimanjunath/kafka-tutorial/blob/main/message-broker.png)
